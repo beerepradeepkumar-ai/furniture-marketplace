@@ -1,0 +1,11 @@
+aws_region = "us-east-1"
+project_name = "furniture-marketplace"
+vpc_id = "vpc-0123456789abcdef0"
+public_subnet_ids = ["subnet-public-a", "subnet-public-b"]
+private_subnet_ids = ["subnet-private-a", "subnet-private-b"]
+container_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/furniture-marketplace:latest"
+confirmation_from_email = "orders@example.com"
+app_min_tasks = 2
+app_max_tasks = 20
+worker_min_tasks = 1
+worker_max_tasks = 10

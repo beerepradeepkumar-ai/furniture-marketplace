@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef"><title>Oak & Loom — Furniture for the way you live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="announcement">Thoughtful furniture, made to stay. <a href="#shop">Explore the collection →</a></div>
+  <header class="header"><a class="brand" href="/" aria-label="Oak and Loom home"><span class="brand-mark">O</span><span>oak<span class="amp">&</span>loom</span></a>
+    <nav><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#craft">Craft & care</a></nav>
+    <div class="header-actions"><button class="icon-btn" id="search-toggle" aria-label="Search">⌕</button><button class="cart-btn" id="cart-open">Bag <span id="cart-count">0</span></button><button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> LIVING, THOUGHTFULLY</div><h1>Make room<br>for <em>slow living.</em></h1><p>Considered pieces for everyday rituals. Crafted with care, designed to grow with you.</p><a class="button dark" href="#shop">Shop the collection <span>→</span></a><div class="hero-note"><b>01 / 03</b><span>Hand-finished in solid oak</span></div></div>
+      <div class="hero-visual"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=85" alt="Warm, sunlit living room with natural wood furniture"><div class="image-caption">The Sunday collection <span>↗</span></div><div class="hero-stamp">MADE FOR<br>THE EVERYDAY</div></div>
+    </section>
+    <section class="trust-row"><div><span class="trust-icon">✳</span><span>Responsibly sourced materials</span></div><div><span class="trust-icon">⌂</span><span>Made by skilled hands</span></div><div><span class="trust-icon">↗</span><span>Free delivery over $500</span></div><div><span class="trust-icon">♡</span><span>Designed to last a lifetime</span></div></section>
+    <section class="shop section" id="shop"><div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Pieces to come home to.</h2></div><a href="#shop" class="text-link">View all pieces <span>→</span></a></div>
+      <div class="filters"><div class="filter-chips"><button class="chip active" data-category="">All pieces</button><button class="chip" data-category="Seating">Seating</button><button class="chip" data-category="Tables">Tables</button><button class="chip" data-category="Storage">Storage</button><button class="chip" data-category="Lighting">Lighting</button></div><label class="sort-label">Sort <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+      <div class="product-grid" id="products"><div class="empty-state">Loading the collection…</div></div>
+    </section>
+    <section class="story section" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Quiet living room with handcrafted furniture"></div><div class="story-copy"><div class="eyebrow">A LITTLE MORE MEANING</div><h2>Less, but<br><em>better.</em></h2><p>We believe the things we live with should bring us joy for years, not just seasons. That’s why every Oak & Loom piece starts with honest materials and ends with a human touch.</p><a class="text-link" href="#craft">Our way of making <span>→</span></a><div class="story-number">01 <span>/ 03</span></div></div></section>
+    <section class="newsletter" id="craft"><div><div class="eyebrow">A NOTE FROM OUR STUDIO</div><h2>Good things take time.</h2><p>Join our occasional letter for new pieces, studio notes and ideas for a slower home.</p></div><form id="newsletter"><input type="email" placeholder="Your email address" aria-label="Email address" required><button type="submit">Join us <span>→</span></button></form></section>
+  </main>
+  <footer><a class="brand" href="/"><span class="brand-mark">O</span><span>oak<span class="amp">&</span>loom</span></a><span>Furniture for the way you live.</span><span>© 2026 Oak & Loom</span></footer>
+  <div class="drawer-backdrop" id="backdrop"></div><aside class="cart-drawer" id="drawer" aria-label="Shopping bag"><div class="drawer-head"><h3>Your bag <span id="drawer-count">0</span></h3><button id="cart-close" aria-label="Close bag">×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-footer"><label>Email for your order confirmation<input id="checkout-email" type="email" placeholder="you@example.com"></label><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0</b></div><button class="button dark checkout" id="checkout">Continue to checkout <span>→</span></button><small>Secure checkout · Confirmation by email</small></div></aside>
+  <div class="toast" id="toast" role="status"></div><script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
